@@ -1,0 +1,37 @@
+{
+  "site_name": "트렌드 인사이트 브리프",
+  "site_tagline": "실시간 이슈·경제·문화 핵심만 빠르게 정리하는 모바일 매거진",
+  "base_url": "https://whghgus3456-cell.github.io/discover-brief",
+  "author_name": "에디터팀",
+  "language": "ko",
+  "adsense_client": "",
+  "adsense_slot_top": "",
+  "adsense_slot_mid": "",
+  "blocked_topic_keywords": [
+    "이혼",
+    "열애",
+    "결혼",
+    "공방",
+    "불륜",
+    "사망",
+    "논란",
+    "고소",
+    "폭행",
+    "마약"
+  ],
+  "preferred_topic_keywords": [
+    "항공",
+    "개봉",
+    "AI",
+    "테크",
+    "경제",
+    "금리",
+    "정책",
+    "여행",
+    "영화",
+    "스마트폰",
+    "지원금",
+    "세금",
+    "전망"
+  ]
+}
