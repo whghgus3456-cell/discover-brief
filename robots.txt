@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://whghgus3456-cell.github.io/discover-brief/sitemap.xml
